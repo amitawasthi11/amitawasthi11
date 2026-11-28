@@ -13,7 +13,7 @@
 - 🌱 Currently learning backend 
 - 💻 Solving DSA problems daily
 - 🚀 Interested in problem solving and Development
-- 📫 Reach me at: awasthiammit412@gmail.com
+- 📫 Reach me at: awasthiamit412@gmail.com
 
 </td>
 
